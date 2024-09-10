@@ -8,7 +8,6 @@
 ## Professors Dashboard
 - Latest 3 courses interacted with
 - Latest completed exam results 
-  - Grades chart
-  - AVG grade
-  - Pass/Fail rate
+  - Grades chart (X - student name, Y - student's exam grade)
+    - Additional info: AVG grade, Pass/Fail rate
 - Upcoming exams
